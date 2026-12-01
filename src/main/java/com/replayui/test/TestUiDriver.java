@@ -539,6 +539,6 @@ public final class TestUiDriver implements ClientModInitializer {
         DebugLog.info("testui: " + text);
     }
 
-    private TestUiDriver() {
+    public TestUiDriver() {
     }
 }
